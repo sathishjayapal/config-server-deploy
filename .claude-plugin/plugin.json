@@ -1,0 +1,9 @@
+{
+  "name": "config-server-deploy",
+  "version": "0.1.0",
+  "description": "Deploy, manage, and troubleshoot sathishproject-config-server on AWS EC2 via Terraform",
+  "author": {
+    "name": "sathish"
+  },
+  "keywords": ["aws", "terraform", "spring-cloud-config", "ec2", "acloud.guru"]
+}
