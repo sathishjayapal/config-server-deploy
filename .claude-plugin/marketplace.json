@@ -9,7 +9,7 @@
     {
       "name": "config-server-deploy",
       "description": "Deploy, manage, and troubleshoot sathishproject-config-server on AWS EC2 via Terraform",
-      "source": ".",
+      "source": "./plugins/config-server-deploy",
       "category": "development"
     }
   ]
