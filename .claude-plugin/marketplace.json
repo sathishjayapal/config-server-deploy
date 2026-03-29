@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sathishjayapal",
+  "description": "Sathish's Claude Code plugins",
+  "owner": {
+    "name": "sathishjayapal"
+  },
+  "plugins": [
+    {
+      "name": "config-server-deploy",
+      "description": "Deploy, manage, and troubleshoot sathishproject-config-server on AWS EC2 via Terraform",
+      "source": ".",
+      "category": "development"
+    }
+  ]
+}
